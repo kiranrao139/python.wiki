@@ -66,7 +66,7 @@ Here we are the concepts of sets are used. The program was given two sets of cla
 Airline Booking Reservation System:
 This question deals with the Object Oriented Programming where we are supposed to create class and objects within it the concept of inheritance, super class and private data is used as follows. 
 
-![](
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/5.PNG)
 
 **Question6:**
 Using NumPy create random vector of size 15 ranging 0-20.
