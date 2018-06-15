@@ -37,29 +37,43 @@ We have discussed the following points as of now and have implemented the topics
 
 **Question1:**
 Password verification:
-Here the Question asks us to do following tasks for the password to be valid which special characters, number, alphabets( one lower case letter and one upper case letter) and length of the password here we use while loop and if statements for verification.  
+Here the Question asks us to do following tasks for the password to be valid which special characters, number, alphabets( one lower case letter and one upper case letter) and length of the password here we use while loop and if statements for verification.
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/1.PNG)
+
+![]( https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/1-1.PNG)
+ 
+
+![](  https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/1-2.PNG)
 
 **Question2:**
 Functions of string:
 Here we take an input from the user and print the middle name using if else conditions and string split inbuilt function and other basic concepts of lists.
 
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/2.PNG)
 
 **Question3:**
 Here we are given a list of numbers and we are supposed to make them into sets whose sum is equal to 0. So, here we used the form of tuple and when it is made into a triplet it is being printed at the end.
 
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/3.PNG)
+
 **Question4:**
 Here we are the concepts of sets are used. The program was given two sets of classes and elements were its students and it was asked to find out the common of both classes and uncommon of both classes. Here we use the inbuilt function unions.
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/4.PNG)
 
 **Question5:**
 Airline Booking Reservation System:
 This question deals with the Object Oriented Programming where we are supposed to create class and objects within it the concept of inheritance, super class and private data is used as follows. 
 
+![](
 
 **Question6:**
 Using NumPy create random vector of size 15 ranging 0-20.
 
 source code link:https://github.com/kiranrao139/python/tree/master/lab%20assignments
 
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab1/6.PNG)
 
 References:
 •	https://stackoverflow.com/
