@@ -24,7 +24,7 @@ Class Id : 1
 
 ***
 **Assignment Link:**
-https://drive.google.com/file/d/12JLRDtFFomVlSXypld2779IrVhooLjfy/view 
+https://drive.google.com/open?id=1y00anV9jG357__FNOQAiiyStcnvwe33k 
 
 ***
 **Question 1:**
