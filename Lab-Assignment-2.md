@@ -40,7 +40,7 @@ Code:
 
 
 Output:
-![](
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/LDA%20output.PNG)
 
 
 ***
@@ -60,27 +60,27 @@ output:
 ***
 **Question 3:**
 
-Extraction of the data from file and saving into the form of the text file:
+Extraction of the data from file and saving into the form of the text file:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/file%20exxt.PNG)
 
-Lemmatization of word after the words are tokenized by the word tokenizer:
+Lemmatization of word after the words are tokenized by the word tokenizer:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/lem%20cod.PNG)
 
-Here next we do the file into bi-grams:
+Here next we do the file into bi-grams:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/bigram.PNG)
 
-Then we make the find the sentences which has more bigrams and highlight them by concatenating and printing them 
+Then we make the find the sentences which has more bigrams and highlight them by concatenating and printing them: <br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/concate%20code.PNG)
 
 Here we can see the outputs:
 
-Lemmatization:
+Lemmatization:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/lemm.PNG)
 
-Top 5 bigrams in the text file:
+Top 5 bigrams in the text file:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/top%205%20freq.PNG)
 
-At the end we see the concatenated text:
+At the end we see the concatenated text:<br>
 
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/concate.PNG)  
 
@@ -92,10 +92,14 @@ If we make K a mammoth number then it will look at a lot of nearest neighbors, t
 
 If we make K too minimal like K=1 then the model will end up being marvelously amazing in light of the way that it will look at its nearest neighbor and if that one neighbor is class 2 then it will be class 2, yet by then if we take one nearby it and that one injury up being class 3 then you'll have a class 2 and 3 by it, and if that returns with you could end up with a checkered like illustration, and a to a great degree complex model that won't have the ability to total up well. 
 
-What I understood through a few classes is that K=10 was seen through expansive experimentation to be the then number to use for KNN. Unmistakably, we can in like manner find a respectable KNN for our specific model through experimentation.
+**K=10**  
 
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/4s.png)
 
-What I understood through a few classes is that K=60 was seen through expansive experimentation to be the best number to use for KNN. Unmistakably, we can in like manner find a respectable KNN for our specific model through experimentation
+
+**K=60**
 
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/4b.png)
+
+
+What I understood through a few classes is that K=60 was seen through expansive experimentation to be the best number to use for KNN. Unmistakably, we can in like manner find a respectable KNN for our specific model through experimentation
