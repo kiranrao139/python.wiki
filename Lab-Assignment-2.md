@@ -35,11 +35,11 @@ Logistic regression:
 Are estimated using maximum likelihood estimate.
 Discriminant analysis: maximizes the difference by use of the estimated mean of the normal distribution
 
-Code:
+Code:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/1.png)
 
 
-Output:
+Output:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/LDA%20output.PNG)
 
 
@@ -50,10 +50,10 @@ Support Vector Machine
 
 The outspread premise work appeared to improve the situation or equivalent to the liner piece in 5/6 of the distinctive models made. Then again regardless they yielded fundamentally the same as results and the direct bit takes less preparing power. Be that as it may, it is a little arrangement of information, so I would even now say that the rbf would be the best alternative for this dataset, yet in the event that the iris dataset was transformed into "huge information" at that point I would utilize the direct portion
 
-code:
+code:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/SVM%20code.PNG)
 
-output:
+output:<br>
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab2/documentation/SVM%20out.PNG)
 
 
