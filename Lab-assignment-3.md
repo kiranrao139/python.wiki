@@ -5,7 +5,7 @@
 ***
 
 
-# Video Link : # https://drive.google.com/open?id=1y00anV9jG357__FNOQAiiyStcnvwe33k
+Video Link : https://drive.google.com/open?id=1y00anV9jG357__FNOQAiiyStcnvwe33k
 
 ## Introduction :
 In this assignment we learnt regression techniques and implementing word embeddings on a data set.
