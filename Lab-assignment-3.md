@@ -12,13 +12,19 @@ In this assignment we learnt regression techniques and implementing word embeddi
 
 ## Objective :
 In this document , we have implemented logistic regression and word embedding by taking new datasets. We changed the hypermaters like 
+
 • learning rate, 
+
 • embedding size
+
 • no. of steps 
+
 • optimizer
+
 and we observed the results in the tensor board by varying the parameters.
 
 ### Task : 1
+
 # Logistic Regression
 
 We have imported the packages like seaborn, sklearn, numpy
@@ -42,21 +48,29 @@ Visulaising the results by plotting the graphs epoch vs loss and epoch vs accura
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab3/documentation/visualising%20the%20result.PNG)
  
 
-Case 1 :
+## Case 1 :
+
 Output graphs for the following parameters
+
 Learning rate = 0.001
+
 No. of steps : 1500
+
 Batch_size =30
+
 Optimizer : GradientDescentOptimizer
 
 
 The following figure shows the loss and the accuracy at different epochs
+
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab3/documentation/epoch%20outputs.PNG)
 
  
 These are the plots for the input data sets epoch (vs) accuracy and loss (vs) epoch.
 
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab3/documentation/1.plot%20accuracy%20vs%20epoch.PNG)
+
+
 
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab3/documentation/1.plot%20loss%20vs%20epoch.PNG) 
  
@@ -94,7 +108,9 @@ Output graph on the tensorboard
 ## Method 2 for program 1 :
 
 Here we used different data set (NORMAL_DLY_sample_csv.csv )
+
 We have take this from the website https://catalog.data.gov/dataset?res_format=CSV
+
 and calculated the accuracy and dispayed the graph in the tensor board.
 
 
@@ -111,7 +127,7 @@ The ouput graph is displayed in the tensor board
 
 ### Task 2 :
 
-## Word Embeddings
+# Word Embeddings
 
 We have implemented the word embeddings for a data set which is taken from the url 
 http://mattmahoney.net/dc/paq8p.zip
@@ -119,10 +135,15 @@ http://mattmahoney.net/dc/paq8p.zip
 ## case 1 :
 
 I have implemented the word embeddings on the data set for the following parameters
+
 Learning rate =0.25
+
 Vocab size = 1000
+
 Embedding size = 100
+
 Optimizer = Adam Optimizer
+
 Number of steps= 1000
 
 The output plot for the word embeddings
@@ -135,13 +156,19 @@ The output graph in the tensor board for the above parameters.
  
 ## Case 2 :
 
+
 Learning rate =0.5
+
 Vocab size = 2000
+
 Embedding size = 150
+
 Optimizer = RMSPropOptimizer
+
 Number of steps= 500
 
 The output plot for the word embeddings
+
 ![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab3/documentation/2nd%20output%20plot2.png)
 
  
@@ -151,10 +178,15 @@ The output graph in the tensor board for the above parameters.
 
 ## Case 3 :
 
+
 Learning rate =2.5
+
 Vocab size = 1500
+
 Embedding size = 200
+
 Optimizer = AdadeltaOptimizer
+
 Number of steps= 750
 
 The output plot for the word embeddings
@@ -168,5 +200,6 @@ The output graph in the tensor board for the above parameters.
 ## References :
 
 www.stackoverflow.com
+
 https://www.youtube.com/?gl=US 
 
