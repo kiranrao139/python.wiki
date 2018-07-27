@@ -241,7 +241,7 @@ By comparing the results from the above , we conclude that we are getting the go
 Among the two models RNN/LSTM model is best suitable for text classification by using the RMSPropOptimizer 
 
 
-References : 
+### References : 
 
 http://colinraffel.com/wiki/neural_network_hyperparameters
 
