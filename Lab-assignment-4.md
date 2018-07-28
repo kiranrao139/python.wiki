@@ -236,6 +236,53 @@ This task is about comparing the results of CNN and RNN/LSTM model.
 By comparing the results from the above , we conclude that we are getting the good accuracy for RNN/LSTM model but we are getting more loss in this case. We are getting less loss in CNN model when compared with RNN/LSTM model but the accuracy is less here. So finally, we can choose RNN/LSTM model for implementing the text classification as the accuracy is more  and the loss is also not too high.
 
 
+## Task 4 : 
+
+It is about implementing the image classification with a CNN model.
+
+### Case 1 : 
+
+In this case we are implementing the image classification with GradientDescentOptimizer and with filter size 16, 36 and final layer 128. Here we took the data set from the following website.
+
+https://www.kaggle.com/warisali2/mnist-database-of-handwritten-digits
+
+
+The following figure shows the accuracy
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab4/documentation/cnn_image%20output1.PNG)
+
+ 
+This figure shows the loss in the tensorboard.
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab4/documentation/cnn_image%20loss1.png)
+
+ 
+This figure shows the Graph in the tensorboard.
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab4/documentation/cnn_image%20graph1.png)
+ 
+### Case 2 : 
+
+In this case we are implementing the image classification with AdamOptimizer and with filter size 32, 64 and final layer 1024.
+
+The following figure shows the accuracy
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab4/documentation/cnn_image%20output2.PNG)
+
+This figure shows the loss in the tensorboard.
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab4/documentation/cnn_image%20loss2.png)
+
+This figure shows the Graph in the tensorboard.
+
+![](https://github.com/kiranrao139/python/blob/master/lab%20assignments/lab4/documentation/cnn_image%20graph2.png)
+
+ 
+### Observation :
+
+From the above two cases, we get the better accuracy = 0.94 for case 2 when using the AdamOptimizer with filter size 32, 64 and final layer 1024.
+
+
 ### Conclusion : 
 
 Among the two models RNN/LSTM model is best suitable for text classification by using the RMSPropOptimizer 
